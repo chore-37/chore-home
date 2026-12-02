@@ -14,3 +14,304 @@
 </style>
 
 <script>(()=>{const y=[["夢見る少女じゃいられない","相川七瀬",1995],["マリーゴールド","あいみょん",2018],["only my railgun","fripSide",2009],["愛を込めて花束を","Superfly",2008],["Your Best Friend","倉木麻衣",2011],["HANABI","Mr.Children",2008],["アイノカタチ","MISIA",2018],["君はロックを聴かない","あいみょん",2017],["愛を伝えたいだとか","あいみょん",2017],["女の子は泣かない","片平里菜",2014],["ハート","あいみょん",2021],["ハルノヒ","あいみょん",2019],["今夜このまま","あいみょん",2018],["オリビアを聴きながら","杏里",1978],["未完成","家入レオ",2020],["気まぐれロマンティック","いきものがかり",2008],["コイスルオトメ","いきものがかり",2006],["YELL","いきものがかり",2009],["笑顔","いきものがかり",2013],["PRIDE","今井美樹",1996],["なごり雪","イルカ",1975],["さくらんぼ","大塚愛",2003],["瞳","大原櫻子",2015],["変わらないもの","奥華子",2006],["ナナ","かりゆし58",2008],["金木犀の夜","きのこ帝国",2018],["東京","きのこ帝国",2014],["クロノスタシス","きのこ帝国",2014],["桜が咲く前に","きのこ帝国",2015],["Secret of my heart","倉木麻衣",2000],["おやすみ泣き声、さよなら歌姫","クリープハイプ",2012],["憂、燦々","クリープハイプ",2013],["明日晴れるかな","桑田佳祐",2007],["星座になれたら","結束バンド",2022],["女々しくて","ゴールデンボンバー",2009],["歌うたいのバラッド","斉藤和義",1997],["五月雨よ","櫻坂46",2022],["それは小さな光のような","さユり",2016],["YUME日和","島谷ひとみ",2003],["亜麻色の髪の乙女","島谷ひとみ",2002],["レイン","シド",2010],["奏","スキマスイッチ",2004],["チェリー","スピッツ",1996],["Arrietty's Song","セシル・コルベル",2010]];let f='すべて';const ok=(n)=>f==='すべて'||n&&(f==='懐メロ'?n<=1999:f==='昭和歌謡'?n<=1988:Math.floor(n/10)*10===+f);function draw(){const a=document.querySelector('#genres');if(!a)return;if(!document.querySelector('#decades'))a.insertAdjacentHTML('beforebegin','<div class="filter-heading">☾ 年代で探す</div><div class="chips" id="decades"></div>');const d=document.querySelector('#decades');d.innerHTML=[['すべて','すべて'],['懐メロ','懐メロ'],['昭和歌謡','昭和歌謡'],['1990','1990年代'],['2000','2000年代'],['2010','2010年代'],['2020','2020年代']].map(x=>'<button class="chip '+(f===x[0]?'active':'')+'" data-d="'+x[0]+'">'+x[1]+'</button>').join('');d.querySelectorAll('button').forEach(b=>b.onclick=()=>{f=b.dataset.d;draw();apply()})}function apply(){let visible=0;document.querySelectorAll('#rows .song').forEach(c=>{const h=c.querySelector('h3')?.textContent||'',p=c.querySelector('p')?.textContent||'';const hit=y.find(x=>h.startsWith(x[0])&&p.includes(x[1]));const show=ok(hit?.[2]);c.style.display=show?'':'none';if(show)visible++});document.querySelectorAll('.artist-group').forEach(g=>g.style.display=[...g.querySelectorAll('.song')].some(s=>s.style.display!=='none')?'':'none');const n=document.querySelector('#count');if(n)n.textContent=visible+'曲'}function run(){draw();apply()}new MutationObserver(()=>setTimeout(run,0)).observe(document.querySelector('#rows'),{childList:true,subtree:true});setTimeout(run,0)})()</script>
+
+<script>(()=>{const rows=`夢見る少女じゃいられない|相川七瀬|1995
+マリーゴールド|あいみょん|2018
+夢をかなえてドラえもん|mao|2007
+only my railgun|fripSide|2009
+sister's noise|fripSide|2013
+愛を込めて花束を|Superfly|2008
+Your Best Friend|倉木麻衣|2011
+HANABI|Mr.Children|2008
+アイノカタチ|MISIA|2018
+Story|AI|2005
+ファンサ|mona|2018
+金曜日のおはよう|Honey Works|2014
+東京サマーセッション|Honey Works|2015
+今好きになる|Honey Works|2014
+世界は恋に落ちている|CHICO with Honey Works|2014
+アイのシナリオ|CHICO with Honey Works|2015
+君はロックを聴かない|あいみょん|2017
+愛を伝えたいだとか|あいみょん|2017
+始まりに|片平里菜|2014
+女の子は泣かない|片平里菜|2014
+貴方解剖純愛歌|あいみょん|2015
+ベーコンエピ|TOMOO|2022
+ハート|あいみょん|2021
+ハルノヒ|あいみょん|2019
+裸の心|あいみょん|2020
+ふたりの世界|あいみょん|2017
+オワリはじまり|かりゆし58|2010
+3636|あいみょん|2022
+桜が降る夜は|あいみょん|2021
+今夜このまま|あいみょん|2018
+恋をしたから|あいみょん|2017
+ラピスラズリ|藍井エイル|2015
+IGNITE|藍井エイル|2014
+INNOCENCE|藍井エイル|2012
+10月無口な君を忘れる|あたらよ|2020
+8.8|あたらよ|2021
+おもかげ(produced by Vaundy)|milet,Aimer&幾多りら|2021
+夏霞|あたらよ|2021
+嘘つき|あたらよ|2021
+貴方の恋人になりたいのです|阿部真央|2009
+I wanna see you|阿部真央|2009
+側にいて|阿部真央|2010
+おかえり|絢香|2008
+にじいろ|絢香|2014
+三日月|絢香|2006
+赤い糸|新垣結衣|2008
+虹|嵐 二宮和也|2011
+手紙〜拝啓　十五の君へ〜|アンジェラ・アキ|2008
+オリビアを聴きながら|杏里|1978
+Shine|家入レオ|2012
+Silly|家入レオ|2014
+君がくれた夏|家入レオ|2015
+太陽の女神|家入レオ|2013
+未完成|家入レオ|2020
+YELL|いきものがかり|2009
+ありがとう|いきものがかり|2010
+コイスルオトメ|いきものがかり|2006
+ブルーバード|いきものがかり|2008
+気まぐれロマンティック|いきものがかり|2008
+笑顔|いきものがかり|2013
+風が吹いている|いきものがかり|2012
+answer|幾田りら|2021
+スパークル|幾田りら|2022
+さんぽ|井上あずみ|1988
+となりのトトロ|井上あずみ|1988
+君をのせて|井上あずみ|1986
+PRIDE|今井美樹|1996
+なごり雪|イルカ|1975
+タッチ|岩崎良美|1985
+センチメンタル・キス|汐れいら|2022
+Automatic-Album Edit-|宇多田ヒカル|1998
+Flavor Of Life|宇多田ヒカル|2007
+FirstLove|宇多田ヒカル|1999
+プロローグ|Uru|2018
+それを愛と呼ぶなら|Uru|2022
+LoveSong|Uru|2021
+あなたがいることで|Uru|2020
+フリージア|Uru|2017
+心得|Uru|2022
+3月9日|Uru|2004
+366日|HY|2008
+NAO|HY|2006
+365日の紙飛行機|AKB48|2015
+ヘビーローテーション|AKB48|2010
+会いたかった|AKB48|2006
+涙サプライズ|AKB48|2009
+恋するフォーチュンクッキー|AKB48|2013
+あなたに出会わなければ|Aimer|2012
+カタオモイ|Aimer|2016
+コイワズライ|Aimer|2019
+星屑ビーナス|Aimer|2012
+蝶蝶結び|Aimer|2016
+六等星の夜|Aimer|2011
+あなたへ贈る歌|erica|2013
+さくらんぼ|大塚愛|2003
+プラネタリウム|大塚愛|2005
+ちっぽけな愛のうた|大原櫻子|2013
+瞳|大原櫻子|2015
+ガーネット|奥華子|2006
+変わらないもの|奥華子|2006
+ILOVE…|official髭男dism|2020
+イエスタデイ|official髭男dism|2019
+Pretender|official髭男dism|2019
+ノーダウト|official髭男dism|2018
+アンマー|かりゆし58|2006
+ナナ|かりゆし58|2008
+魔法の絨毯|川崎鷹也|2018
+クロノスタシス|きのこ帝国|2014
+ラプス|きのこ帝国|2015
+怪獣の腕の中|きのこ帝国|2015
+金木犀の夜|きのこ帝国|2018
+桜が咲く前に|きのこ帝国|2015
+疾走|きのこ帝国|2013
+東京|きのこ帝国|2014
+猫とアレルギー|きのこ帝国|2015
+いつも何度でも|木村弓|2001
+いのちの名前|木村弓|2001
+Secret of my heart|倉木麻衣|2000
+Time after time〜花舞う街で〜|倉木麻衣|2003
+渡月橋〜君想ふ〜|倉木麻衣|2017
+exダーリン|クリープハイプ|2012
+おやすみ泣き声、さよなら歌姫|クリープハイプ|2012
+オレンジ|クリープハイプ|2012
+手と手|クリープハイプ|2010
+二十九、三十|クリープハイプ|2013
+本当なんてぶっ飛ばしてよ|クリープハイプ|2016
+憂、燦々|クリープハイプ|2013
+栞|クリープハイプ|2018
+愛唄|GReeeeN|2007
+キセキ|GReeeeN|2008
+明日晴れるかな|桑田佳祐|2007
+星座になれたら|結束バンド|2022
+Period|CHEMISTRY|2005
+サイレントマジョリティー|欅坂46|2016
+夏の花は向日葵だけじゃない|欅坂46|2016
+Moon Crying|倖田來未|2008
+愛のうた|倖田來未|2007
+卒業|小枝理子、小笠原秋|2013
+女々しくて|ゴールデンボンバー|2009
+愛情|小柳ゆき|2000
+恋人失格|コレサワ|2019
+たばこ|コレサワ|2017
+にゃんにゃんにゃん|コレサワ|2018
+元彼女のみなさまへ|コレサワ|2021
+人生|コレサワ|2017
+歌うたいのバラッド|斉藤和義|1997
+いつか|SaucyDog|2017
+結|SaucyDog|2020
+シンデレラボーイ|SaucyDog|2021
+五月雨よ|櫻坂46|2022
+それは小さな光のような|さユり|2016
+フラレガイガール|さユり|2016
+ミカヅキ|さユり|2015
+航海の唄|さユり|2019
+十億年|さユり|2018
+平行線|さユり|2015
+丸の内サディスティック|椎名林檎|1999
+君に贈る歌~Song For You|シェネル|2012
+レイン|シド|2010
+嘘|シド|2009
+YUME日和|島谷ひとみ|2003
+亜麻色の髪の乙女|島谷ひとみ|2002
+この夜を止めてよ|JUJU|2010
+Over Drive|JUDY AND MARY|1995
+そばかす|JUDY AND MARY|1996
+君の知らない物語|supercell|2009
+Perfect Day|supercell|2011
+輝く月のように|Superfly|2012
+奏|スキマスイッチ|2004
+瞬間センチメンタル|SCAHDAL|2010
+パート・オブ・ユア・ワールド|すずきまゆみ|1989
+正しくなれない|ずっと真夜中でいいのに。|2020
+秒針を噛む|ずっと真夜中でいいのに。|2018
+愛のうた|ストロベリー・フラワー|2001
+チェリー|スピッツ|1996
+眠り姫|sekai no owari|2012
+Arrietty's Song|セシル・コルベル|2010
+LOVEずっきゅん|相対性理論|2008
+おはようオーパーツ|相対性理論|2010
+スマトラ警備隊|相対性理論|2010
+チャイナアドバイス|相対性理論|2010
+ミス・パラレルワールド|相対性理論|2009
+気になるあの娘|相対性理論|2010
+人工衛星|相対性理論|2008
+地獄先生|相対性理論|2009
+百年戦争|相対性理論|2010
+secret base|zone|2001
+魂のルフラン|高橋洋子|1997
+残酷な天使のテーゼ|高橋洋子|1995
+シャングリラ|チャットモンチー|2006
+世界が終わる夜に|チャットモンチー|2007
+染まるよ|チャットモンチー|2008
+ハレンチ|ちゃんみな|2021
+晩餐歌|tuki.|2023
+風になる|つじあやの|2002
+猫|DISH//|2017
+ヴァンパイア|DECO*27|2021
+妄想感傷代償連盟|DECO*27|2016
+さよならの夏|手嶌葵|2011
+テルーの唄|手嶌葵|2006
+明日への手紙|手嶌葵|2016
+おとなの掟|Doughnuts Hole|2017
+紡ぐ|とた|2022
+雪の華|中島美嘉|2003
+銀の龍の背に乗って|中島みゆき|2003
+糸|中島みゆき|1998
+ホール・ニュー・ワールド|中村倫也、木下晴香|2019
+涙そうそう|夏川りみ|2001
+島唄|夏川りみ|2002
+ハナノイロ|nano.RIPE|2011
+夜明けと蛍|n-buna|2015
+ありがとうForever...|西内まりや|2014
+1999|にしな|2020
+ヘビースモーク|にしな|2020
+ワンルーム|にしな|2020
+青藍遊泳|にしな|2020
+Dear...|西野カナ|2009
+if|西野カナ|2010
+たとえ どんなに...|西野カナ|2011
+トリセツ|西野カナ|2015
+会いたくて会いたくて|西野カナ|2010
+ツキミソウ|Novelbright|2020
+何度めの青空か？|乃木坂46|2014
+怪獣の花唄|Vaundy|2020
+踊り子|Vaundy|2021
+そんなbitterな話|Vaundy|2023
+ひまわりの約束|秦基博|2014
+クリスマスソング|backnumber|2015
+高嶺の花子さん|backnumber|2013
+HAPPYBIRTHDAY|backnumber|2019
+水平線|backnumber|2020
+恋愛サーキュレーション|花澤香菜|2010
+SEASONS|浜崎あゆみ|2000
+Voyage|浜崎あゆみ|2002
+MY ALL|浜崎あゆみ|2008
+拝啓、少年よ|Hamp Back|2018
+シル・ヴ・プレジデント|P丸様|2021
+島人ぬ宝|BEGIN|2002
+1999|羊文学|2020
+more than words|羊文学|2023
+オーケストラ|BiSH|2016
+beautifulさ|BiSH|2018
+プロミスザスター|BiSH|2017
+My landscape|BiSH|2017
+星が瞬く夜に|BiSH|2015
+ハナミズキ|一青窈|2004
+LET IT OUT|福原みほ|2009
+やさしさで溢れるように|Flower|2016
+炎|LiSA|2020
+crossing field|LiSA|2012
+紅蓮華|LiSA|2019
+Catch the Moment|LiSA|2017
+HADASHi NO STEP|LiSA|2021
+好きだ。|Little Glee Monster|2015
+ヨワネハキ|MAISONdes|2021
+ヒカリヘ|miwa|2012
+リブート|miwa|2019
+Don't Cry anymore|miwa|2010
+オトシモノ|miwa|2010
+君に出会えたから|miwa|2014
+点描の唄|Mrs.GREEEN APPLE|2018
+ダーリン|Mrs.GREEEN APPLE|2025
+僕のこと|Mrs.GREEEN APPLE|2019
+明日も|MUSH&Co.|2013
+恋人ができたんだ|My Hair is Bad|2016
+Hello Again~昔からある場所~|My Little Lover|1995
+ハナノイロ|nano.RIPE|2011
+ILOVE…|official髭男dism|2020
+Wherever you are|ONEOKROCK|2010
+欲望に満ちた青年団|ONEOKROCK|2007
+愛のしるし|PUFFY|1998
+M|PRINCESS PRINCESS|1988
+そっけない|RADWIMPS|2018
+なんでもないや|RADWIMPS|2016
+すずめ|RADWIMPS|2022
+グランドエスケープ|RADWIMPS|2019
+愛にできることはまだあるかい|RADWIMPS|2019
+memeshe|RADWIMPS|2006
+ANIMA|ReoNa|2020
+春風|Rihwa|2014
+瞬間センチメンタル|SCAHDAL|2010
+ありがとう|SUPER BEAVER|2020
+夜に駆ける|YOASOBI|2019
+怪物|YOASOBI|2021
+群青|YOASOBI|2020
+アイドル|YOASOBI|2023
+アンコール|YOASOBI|2021
+ハルカ|YOASOBI|2020
+あの夢をなぞって|YOASOBI|2020
+ハルジオン|YOASOBI|2020
+優しい彗星|YOASOBI|2021
+Summersong|YUI|2008
+HELLO|YUI|2010
+Happy Birthday to you you|YUI|2007
+Namidairo|YUI|2008
+YOU|YUI|2006
+Good-bye days|YUI|2006
+feel my soul|YUI|2005
+Rollig star|YUI|2007
+制服|松田聖子|1982`.trim().split('\n');const m=Object.fromEntries(rows.map(x=>{const a=x.split('|');return [a[0]+'|'+a[1],+a[2]]}));let f2='すべて';const pass=n=>f2==='すべて'||!!n&&(f2==='懐メロ'?n<=1999:f2==='昭和歌謡'?n<=1988:Math.floor(n/10)*10===+f2);function apply2(){let count=0;document.querySelectorAll('#rows .song').forEach(c=>{const title=(c.querySelector('h3')?.childNodes[0]?.textContent||'').trim(),artist=(c.querySelector('p')?.textContent||'').replace(/^[^　]*　/,'').trim(),show=pass(m[title+'|'+artist]);c.style.display=show?'':'none';if(show)count++});document.querySelectorAll('.artist-group').forEach(g=>g.style.display=[...g.querySelectorAll('.song')].some(s=>s.style.display!=='none')?'':'none');if(document.querySelector('#count'))document.querySelector('#count').textContent=count+'曲'}function start(){const d=document.querySelector('#decades');if(!d||d.dataset.moreyears)return;d.dataset.moreyears='1';d.addEventListener('click',e=>{const b=e.target.closest('button[data-d]');if(!b)return;f2=b.dataset.d;setTimeout(apply2,0)});new MutationObserver(()=>{if(f2!=='すべて')setTimeout(apply2,0)}).observe(document.querySelector('#rows'),{childList:true,subtree:true})}setTimeout(start,200)})()</script>
